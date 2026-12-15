@@ -141,8 +141,14 @@
             "https://github.com/biagio-scaglia",
             "https://github.com/biagio-scaglia/KawaiJS",
             "https://www.npmjs.com/package/kawaijs",
-            "https://biagio-scaglia.github.io/KawaiJS/"
-          ]
+            "https://biagio-scaglia.github.io/KawaiJS/",
+            "https://www.fiverr.com/biagio_scaglia"
+          ],
+          "potentialAction": {
+            "@type": "DonateAction",
+            "name": "Donate to Biagio Scaglia via PayPal",
+            "target": "https://paypal.me/BiagioScaglia"
+          }
         },
         {
           "@type": "FAQPage",
@@ -211,7 +217,9 @@
       "https://github.com/biagio-scaglia/KawaiJS",
       "https://www.npmjs.com/package/kawaijs",
       "https://github.com/biagio-scaglia",
-      "https://biagio-scaglia.github.io/KawaiJS/"
+      "https://biagio-scaglia.github.io/KawaiJS/",
+      "https://www.fiverr.com/biagio_scaglia",
+      "https://paypal.me/BiagioScaglia"
     ],
     "sitemapPaths": [
       "showcase/",

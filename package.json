@@ -33,6 +33,16 @@
     "typescript"
   ],
   "author": "Biagio Scaglia",
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/BiagioScaglia"
+    },
+    {
+      "type": "individual",
+      "url": "https://www.fiverr.com/biagio_scaglia"
+    }
+  ],
   "license": "MIT",
   "devDependencies": {
     "@codemirror/commands": "^6.11.0",
