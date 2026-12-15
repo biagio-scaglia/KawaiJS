@@ -493,6 +493,15 @@ Style via CSS variables / `.kawa-*` classes, or supply your own classes that imp
 
 ---
 
+## 💖 Support
+
+If this project helps you, you can support its development:
+
+- 💙 **Donate**: [paypal.me/BiagioScaglia](https://paypal.me/BiagioScaglia)
+- 🟢 **Hire me on Fiverr**: [@biagio_scaglia](https://www.fiverr.com/biagio_scaglia)
+
+---
+
 ## 📜 License
 
 MIT License © 2026 [Biagio Scaglia](https://github.com/biagio-scaglia)
